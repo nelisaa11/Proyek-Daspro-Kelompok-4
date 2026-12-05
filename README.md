@@ -54,10 +54,17 @@ Pembuatan program didasarkan pada permasalahan pengelolaan persediaan pangan, se
 Proyek ini juga memiliki keterkaitan dengan **Sustainable Development Goals (SDGs) Tujuan 2: Tanpa Kelaparan (Zero Hunger)**, khususnya dalam mendukung pengelolaan dan pemantauan ketersediaan pangan.
 
 ## Pengembang
-**Kelompok 4 – KOM B1'26**  
-Program Studi D-3 Teknik Informatika  
+**Kelompok 4 – KOM B1'26**
+**1. GREGORIUS HOT HASONANGAN PURBA	261712056
+2. HABIB MAULANA SIREGAR	         261712049
+3. DIORY BRIANA SIREGAR	            261712060
+4. BETHANIA DAMAYANTI HUTAGAOL	   261712064
+5. LIVEN MARTUA ARITONANG	         261712067
+6. NUR ELISABETH LASE	            251712099** 
+
+**Program Studi D-3 Teknik Informatika  
 Fakultas Vokasi – Universitas Sumatera Utara  
-Tahun 2026
+Tahun 2026**
 
 ## Penutup
 Program Sistem Manajemen Ketersediaan Pangan diharapkan dapat menjadi sarana penerapan ilmu dasar pemrograman Python sekaligus memberikan solusi sederhana dalam pengelolaan dan pemantauan persediaan pangan.
